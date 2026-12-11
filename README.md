@@ -10,7 +10,26 @@ Mit dem Barrierefreien MediaCenter für Windows können Sie per Tastatur und Scr
 - **Mediatheken und YouTube.** Öffnen Sie einzelne Mediatheken oder sortieren Sie neu hinzugefügte Beiträge nach Titel oder Sender. Nach der Anmeldung bei YouTube finden Sie auch Ihre Playlists und neue Videos Ihrer abonnierten Kanäle.
 - **Bedienung.** Mit den Pfeiltasten bewegen Sie sich durch Listen. Die Eingabetaste öffnet den gewählten Eintrag, F1 die Hilfe. Auf Wunsch sagt der Screenreader die Listenposition an, etwa „2 von 5“.
 
+### Free und Pro im Vergleich
+
+#### Free und Pro
+
+- Live-TV über M3U oder einen unterstützten TV-Tuner, Webradio und Programmführer (EPG), sofern Programmdaten verfügbar sind.
+- Öffentlich-rechtliche Mediatheken und öffentliche YouTube-Videos lassen sich im MediaCenter durchsuchen und abspielen. Joyn, Amazon Music, Spotify und Audible öffnen sich im Browser.
+- Tastaturbedienung, Screenreader-Ansagen, F1-Hilfe und F2-Diagnose.
+- Im EPG eine Sendung zur lokalen Aufnahme einplanen. In Free lässt sich je unterstütztem Quellentyp ein Anbieter aktivieren. M3U und die darüber angebundenen Tuner teilen sich diesen Platz.
+
+#### Zusätzlich in Pro
+
+- Xtream-Anbieter, mehrere Anbieter desselben Typs und lokale Medienordner einschließlich ISO/IMG.
+- Favoriten, Merkliste, Weiterschauen und TV-Archiv, sofern der Anbieter ein Archiv bereitstellt.
+- Persönliche YouTube-Abos und Playlists, eine frei einstellbare Primetime und Multiview mit bis zu vier gleichzeitig abspielbaren Videos.
+- Senderübergreifende EPG-Suche, Catch-up-Wiederherstellung und Cloud-Übertragung von Aufnahmen. Archivfunktionen setzen ein Angebot des TV-Anbieters voraus.
+- Chromecast, anpassbare Tastenkürzel, Konfigurationsexport und -import sowie Cloud-Backups.
+
 ### Downloads und Versionshinweise
+
+[Aktuelle Windows-Version herunterladen](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [MediaCenter im Shop](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
 Für jede veröffentlichte Version finden Sie die Änderungen auf der Release-Seite. Die zugehörigen Windows-Dateien stehen dort unter „Assets“. [Zu den Downloads und Versionshinweisen](https://github.com/blinddark/barrierefreies-mediacenter/releases)
 
@@ -22,6 +41,25 @@ Barrierefreies MediaCenter is a Windows app for watching live TV, browsing broad
 - **On-demand libraries and YouTube.** Browse individual broadcasters’ libraries or sort recent additions by title or broadcaster. Sign in to YouTube to find your playlists and new videos from channels you subscribe to.
 - **Keyboard and screen reader controls.** Use the arrow keys to move through lists, Enter to open the selected item and F1 for help. You can turn on list position announcements to hear, for example, “2 of 5”.
 
+### Compare Free and Pro
+
+#### Free and Pro
+
+- Live TV via M3U or a supported TV tuner, internet radio and a programme guide (EPG) where listings are available.
+- Browse and play public broadcasters’ media libraries and public YouTube videos in MediaCenter. Joyn, Amazon Music, Spotify and Audible open in your browser.
+- Keyboard navigation, screen reader announcements, F1 help and F2 diagnostics.
+- Schedule a local recording from the EPG. Free supports one active provider per supported source type. M3U and tuners connected through M3U share that slot.
+
+#### Additional Pro features
+
+- Xtream providers, multiple providers of the same type and local media folders including ISO/IMG.
+- Favourites, a watchlist, continue watching and TV catch-up where supported by your provider.
+- Personal YouTube subscriptions and playlists, custom prime time and Multiview for up to four playable videos.
+- Cross-channel EPG search, catch-up recovery and cloud transfers for recordings. Catch-up features require a compatible TV provider.
+- Chromecast, custom keyboard shortcuts, configuration export and import, and cloud backups.
+
 ### Downloads and release notes
+
+[Download the latest stable Windows release](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [MediaCenter shop](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
 Each published release has its own page describing what changed. The Windows downloads for that version appear under “Assets”. [View downloads and release notes](https://github.com/blinddark/barrierefreies-mediacenter/releases)
