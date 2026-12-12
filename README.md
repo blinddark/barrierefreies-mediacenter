@@ -27,6 +27,16 @@ Mit dem Barrierefreien MediaCenter für Windows können Sie per Tastatur und Scr
 - Senderübergreifende EPG-Suche, Catch-up-Wiederherstellung und Cloud-Übertragung von Aufnahmen. Archivfunktionen setzen ein Angebot des TV-Anbieters voraus.
 - Chromecast, anpassbare Tastenkürzel, Konfigurationsexport und -import sowie Cloud-Backups.
 
+### Einblicke ins MediaCenter
+
+Die Bilder zeigen die Windows-Version 2.70.1 mit erfundenen Beispielsendern.
+
+![Live-TV mit Navigation links, Sendergruppen in der Mitte und zwölf Beispielsendern rechts. Ausgewählt ist „Welt der Berge“.](bilder/live-tv.png)
+
+![Einstellungen für Barrierefreiheit im hellen Design. Kurze Screenreader-Ansagen und die bevorzugte Tonspur „Audiodeskription / Hörfilm“ sind ausgewählt.](bilder/barrierefreiheit.png)
+
+![Tastenkürzel im dunklen Design. F1 öffnet die Hilfe, F2 die Systemdiagnose und F6 wechselt zur nächsten Bediengruppe.](bilder/tastenkuerzel.png)
+
 ### Downloads und Versionshinweise
 
 [Aktuelle Windows-Version herunterladen](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [MediaCenter im Shop](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
@@ -57,6 +67,16 @@ Barrierefreies MediaCenter is a Windows app for watching live TV, browsing broad
 - Personal YouTube subscriptions and playlists, custom prime time and Multiview for up to four playable videos.
 - Cross-channel EPG search, catch-up recovery and cloud transfers for recordings. Catch-up features require a compatible TV provider.
 - Chromecast, custom keyboard shortcuts, configuration export and import, and cloud backups.
+
+### Inside MediaCenter
+
+These screenshots show the German interface of version 2.70.1 for Windows with fictional sample channels.
+
+![Live TV with navigation on the left, channel groups in the middle and twelve sample channels on the right. “Welt der Berge” is selected.](bilder/live-tv.png)
+
+![Accessibility settings in the light theme, with short screen reader announcements and audio description selected as the preferred audio track.](bilder/barrierefreiheit.png)
+
+![Keyboard shortcuts in the dark theme. F1 opens help, F2 opens diagnostics and F6 moves to the next control group.](bilder/tastenkuerzel.png)
 
 ### Downloads and release notes
 
