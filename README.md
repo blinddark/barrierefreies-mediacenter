@@ -22,13 +22,28 @@ Mit dem Barrierefreien MediaCenter für Windows können Sie per Tastatur und Scr
 - **Podcasts in Pro** – Suchen Sie unter „Online-Medien → Podcasts“ nach einer Sendung oder fügen Sie einen RSS-Feed hinzu. Mit der Leertaste markieren Sie öffentliche Folgen für den Download. Umschalt+F10 öffnet das Kontextmenü.
 - **Navigation** – Mit Strg+Alt+Pfeil hoch oder runter verschieben Sie einen Eintrag innerhalb seiner Gruppe. F1 öffnet die Hilfe. Die Versionshinweise beschreiben auch die neue Fotoverwaltung und die Wahl der Videoqualität auf Medienservern.
 
+### Wann brauche ich ein Konto oder ein Abo?
+
+In MediaCenter Free und Pro können Sie Joyn, waipu.tv, Zattoo, Spotify, Amazon Music und Audible mit F4 unter „Medienquellen auswählen“ einblenden. Die Anmeldung erfolgt direkt beim Anbieter. Ein MediaCenter-Kauf oder eine Testlizenz enthält kein Abo bei einem Streamingdienst. Das Angebot kann je nach Land abweichen.
+
+- **[Joyn](https://www.joyn.de/ueber-joyn)** – Viele Inhalte sind kostenlos. Bei manchen Sendungen müssen Sie sich mit einem kostenlosen Konto anmelden. Für entsprechend gekennzeichnete Titel brauchen Sie Joyn PLUS+.
+- **[waipu.tv](https://www.waipu.tv/hilfe/articles/211842529)** – Sie brauchen ein waipu.tv-Konto. Die Senderauswahl hängt vom Paket ab. Aufnahmen erfordern ein Paket mit Aufnahmefunktion.
+- **[Zattoo](https://support.zattoo.com/hc/de/articles/39381303425682-Zattoo-Abos-und-Preise-im-%C3%9Cberblick)** – Sie brauchen ein Zattoo-Konto. Welche Sender, Aufnahmen und Wiederholungen Sie nutzen können, hängt vom Land und vom Tarif ab.
+- **[Spotify](https://www.spotify.com/de/free/)** – Für Ihre Bibliothek und Playlists melden Sie sich bei Spotify an. Spotify Free enthält Werbung. Einige Wiedergabefunktionen erfordern Premium.
+- **[Amazon Music](https://music.amazon.de/)** – Für Ihre Musikbibliothek brauchen Sie ein Amazon-Konto. Es gibt ein kostenloses Angebot. Musikauswahl und Wiedergabemöglichkeiten unterscheiden sich je nach Prime-Mitgliedschaft oder Music-Unlimited-Abo.
+- **[Audible](https://www.audible.de/ep/vorteile)** – Melden Sie sich mit Ihrem Audible- oder Amazon-Konto an. Gekaufte Hörbücher bleiben auch nach dem Abo verfügbar. Für Titel aus dem enthaltenen Abo-Katalog brauchen Sie ein aktives, passendes Abo.
+- **YouTube** – Viele öffentliche Videos lassen sich in Free ohne Anmeldung abspielen. Für persönliche Abos und Playlists benötigen Sie MediaCenter Pro und ein verbundenes Google-Konto.
+- **Podcasts und Medienserver** – Diese Bereiche gehören zu Pro. Öffentliche Podcast-Feeds lassen sich ohne Konto nutzen. Private Feeds können einen Zugang oder ein Abo erfordern. Für Plex, Jellyfin oder Emby brauchen Sie Zugriff auf den jeweiligen Server.
+
+Die eingebetteten Player benötigen die [Microsoft Edge WebView2-Laufzeit](https://developer.microsoft.com/de-de/microsoft-edge/webview2/). Falls sich ein Player nicht öffnet, prüfen Sie die Internetverbindung und die installierte Laufzeit. Mit F5 prüfen Sie im jeweiligen Dienst den Anmeldestatus und mit Strg+F5 laden Sie die Liste neu.
+
 ### Free und Pro im Vergleich
 
 #### Free und Pro
 
 - DAISY-Bücher mit Inhaltsverzeichnis, Seiten und Lesezeichen sowie HörMal mit Livestreams, Veranstaltungen und dem Podcast SICHTBAR.
 - Live-TV über M3U oder einen unterstützten TV-Tuner, Webradio und Programmführer (EPG), sofern Programmdaten verfügbar sind.
-- Öffentlich-rechtliche Mediatheken und öffentliche YouTube-Videos lassen sich im MediaCenter durchsuchen und abspielen. Joyn, Amazon Music, Spotify und Audible haben eigene Listen im MediaCenter.
+- Öffentlich-rechtliche Mediatheken und öffentliche YouTube-Videos lassen sich im MediaCenter durchsuchen und abspielen. Joyn, waipu.tv, Zattoo, Amazon Music, Spotify und Audible haben eigene Listen im MediaCenter.
 - Audio-CDs und BIN/CUE-Abbilder abspielen und als MP3 mit 320 kbit/s und ID3-Tags speichern.
 - Tastaturbedienung, Screenreader-Ansagen, F1-Hilfe und F2-Diagnose.
 - Im EPG eine Sendung zur lokalen Aufnahme einplanen. In Free lässt sich je unterstütztem Quellentyp ein Anbieter aktivieren. M3U und die darüber angebundenen Tuner teilen sich diesen Platz.
@@ -63,6 +78,34 @@ Ab MediaCenter 2.71.2 können Sie Pro nach einem erfolgreichen Lizenzabgleich au
 Unter „Einstellungen → Konto & Lizenzen“ zeigt „Offline nutzbar bis“ die Frist für diesen PC. Wählen Sie vor einer Reise „Lizenzstatus jetzt prüfen“. Ohne neue Bestätigung wechselt das Programm nach Ablauf der Frist zu Free. Eine erfolgreiche Prüfung einer gültigen Lizenz schaltet Pro wieder frei. Bei einer Offline-Datei zählt das Ausstellungsdatum. Der erneute Import derselben Datei verlängert die Frist nicht. In früheren Versionen gilt regulär eine Frist von 24 Stunden.
 
 ### Einblicke ins MediaCenter
+
+Die Bilder zeigen die deutsche Windows-Version mit erfundenen Beispieldaten.
+
+#### Musik in der Spotify-Liste auswählen
+
+Öffnen Sie „Online-Medien → Spotify“. Wählen Sie links einen Bereich, drücken Sie Enter und wechseln Sie mit Tab in die Titelliste. Die Pfeiltasten ändern die Auswahl. Umschalt+F10 öffnet das Kontextmenü. Über „Bei Spotify verwalten“ gelangen Sie zur Anmeldung.
+
+![Spotify mit Bereichen links und vier gespeicherten Titeln rechts. „Am Fluss“ hat den Fokus. Unter der Liste stehen die Schalter für Wiedergabe, Anmeldung und Verwaltung.](bilder/spotify-listen.png)
+
+#### Zwei Titel von einer Audio-CD speichern
+
+Wählen Sie unter „Downloads → Audio-CD abspielen oder speichern“ das Laufwerk oder die CUE-Datei eines BIN/CUE-Abbilds. CD-Text kann vorhandene Titelnamen liefern. Die Online-Suche bei MusicBrainz ist freiwillig. Mit der Leertaste markieren Sie zum Beispiel Titel 2 und 4. Für einen einzelnen Titel wählen Sie mit Umschalt+F10 „Nur diesen Titel speichern …“.
+
+![Die Titel 2 und 4 des Beispielalbums „Ein Tag an der Saale“ sind markiert. Der Titelname lässt sich unter der Liste ändern.](bilder/audio-cd-titelliste.png)
+
+#### Format vor dem Speichern prüfen
+
+Wählen Sie „Markierte Titel speichern …“. Free speichert MP3 mit 320 kbit/s und ID3-Tags. Pro bietet zusätzlich FLAC, Opus, AAC und eine Qualitätswahl. Mit „Zielordner wählen und speichern …“ fahren Sie fort. Esc bringt Sie mit unveränderter Auswahl zur Titelliste zurück. Ein weiteres Esc schließt das CD-Fenster.
+
+![Die Formatprüfung zeigt zwei Titel, Opus und 384 kbit/s mit variabler Bitrate. Darunter können Sie den Zielordner wählen oder zur Liste zurückgehen.](bilder/audio-cd-speichern.png)
+
+#### Videos in Pro als MKV speichern
+
+Wählen Sie unter „Lokale Medien“ ein Video und öffnen Sie mit Umschalt+F10 die Konvertierung. Mit „Ungefähre Zielgröße“ geben Sie die gewünschte Größe pro Datei an. Die Originale bleiben erhalten. Bei ungeschützten DVDs und Blu-rays erreichen Sie die Titelauswahl über „Disc-Laufwerk öffnen“. Eine Umwandlung auf dem Medienserver erfordert die passenden Rechte und Serverfunktionen.
+
+![Für zwei MKV-Kopien sind H.265 und ungefähr 1500 MB pro Datei gewählt. Die endgültige Größe kann abweichen.](bilder/video-konvertieren.png)
+
+#### Weitere Bereiche
 
 DAISY, HörMal und Podcasts in Version 2.71.0 mit erfundenen Beispieldaten
 
@@ -106,13 +149,28 @@ Barrierefreies MediaCenter is a Windows app for watching live TV, browsing broad
 - **Podcasts in Pro** – Go to Online media → Podcasts to search for a show or add an RSS feed. Use Space to select public episodes for download. Shift+F10 opens the context menu.
 - **Navigation** – Press Ctrl+Alt+Up or Down to move an item within its group. Press F1 for help. The release notes also cover the new photo tools and video quality options for media servers.
 
+### Which services require an account or subscription?
+
+Press F4 and choose “Select media sources” to enable Joyn, waipu.tv, Zattoo, Spotify, Amazon Music and Audible in MediaCenter Free or Pro. Sign in directly with each provider. A MediaCenter purchase or trial does not include any streaming subscriptions. Availability varies by country.
+
+- **[Joyn](https://www.joyn.de/ueber-joyn)** – Many programmes are free. Some require a free account. Titles marked Joyn PLUS+ require a subscription.
+- **[waipu.tv](https://www.waipu.tv/hilfe/articles/211842529)** – You need a waipu.tv account. Your plan determines the channel selection. Recording requires a plan that includes it.
+- **[Zattoo](https://support.zattoo.com/hc/de/articles/39381303425682-Zattoo-Abos-und-Preise-im-%C3%9Cberblick)** – You need a Zattoo account. Channels, recording and replay depend on your country and plan.
+- **[Spotify](https://www.spotify.com/de/free/)** – Sign in to access your library and playlists. Spotify Free includes ads. Some playback options require Premium.
+- **[Amazon Music](https://music.amazon.de/)** – Sign in with an Amazon account to use your library. A free selection is available. The catalogue and playback options vary with Prime membership or a Music Unlimited subscription.
+- **[Audible](https://www.audible.de/ep/vorteile)** – Sign in with your Audible or Amazon account. Audiobooks you bought remain available after your membership ends. Titles included only in the subscription catalogue require an eligible active membership.
+- **YouTube** – Many public videos play in Free without signing in. Your personal subscriptions and playlists require MediaCenter Pro and a connected Google account.
+- **Podcasts and media servers** – These sections require Pro. Public podcast feeds normally work without an account. Private feeds may require credentials or a subscription. For Plex, Jellyfin or Emby you need permission to access the server.
+
+The embedded players require the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/). If a player fails to open, check your internet connection and the installed runtime. Press F5 in the service to check your sign-in status and Ctrl+F5 to reload the list.
+
 ### Compare Free and Pro
 
 #### Free and Pro
 
 - DAISY books with a table of contents, pages and bookmarks, plus HörMal live streams, events and the SICHTBAR podcast.
 - Live TV via M3U or a supported TV tuner, internet radio and a programme guide (EPG) where listings are available.
-- Browse and play public broadcasters’ media libraries and public YouTube videos in MediaCenter. Joyn, Amazon Music, Spotify and Audible have their own lists in MediaCenter.
+- Browse and play public broadcasters’ media libraries and public YouTube videos in MediaCenter. Joyn, waipu.tv, Zattoo, Amazon Music, Spotify and Audible have their own lists in MediaCenter.
 - Play audio CDs and BIN/CUE images and save tracks as MP3 at 320 kbit/s with ID3 tags.
 - Keyboard navigation, screen reader announcements, F1 help and F2 diagnostics.
 - Schedule a local recording from the EPG. Free supports one active provider per supported source type. M3U and tuners connected through M3U share that slot.
@@ -147,6 +205,34 @@ From MediaCenter 2.71.2, offline access after a successful licence check lasts u
 Under Settings → Account & licences, look for “Offline access until”. Before a trip, select “Check licence status now”. When the offline period expires, the app switches to Free. A successful check restores Pro if the licence is valid. For offline files, the period starts when the file is issued. Importing the same file again does not restart the period. Earlier versions use a standard 24-hour limit.
 
 ### Inside MediaCenter
+
+These screenshots show the German Windows interface with fictional examples.
+
+#### Choose music in the Spotify list
+
+Open “Online media → Spotify”. Choose a section on the left, press Enter and use Tab to move to the tracks. Use the arrow keys to select a track. Shift+F10 opens the context menu. Select “Manage on Spotify” to sign in.
+
+![Spotify sections on the left and four saved tracks on the right. “Am Fluss” has focus. Playback, sign-in status and account controls appear below.](bilder/spotify-listen.png)
+
+#### Save two tracks from an audio CD
+
+Under “Downloads → Play or save audio CD”, choose the drive or the CUE file for a BIN/CUE image. CD-Text can supply track names. The MusicBrainz lookup is optional. Press Space to select tracks 2 and 4, for example. To save one track, press Shift+F10 and choose “Save only this track …”.
+
+![Tracks 2 and 4 of the sample album “Ein Tag an der Saale” are checked. The track name can be edited below the list.](bilder/audio-cd-titelliste.png)
+
+#### Review the format before saving
+
+Choose “Save checked tracks …”. Free saves MP3 at 320 kbit/s with ID3 tags. Pro also offers FLAC, Opus, AAC and quality settings. Choose the destination folder to continue. Esc returns to the track list with your selection intact. Press Esc again to close the CD window.
+
+![The review shows two tracks, Opus and a variable bit rate of 384 kbit/s. Choose the destination folder or return to the list.](bilder/audio-cd-speichern.png)
+
+#### Save videos as MKV files in Pro
+
+In “Local media”, select a video and press Shift+F10 for conversion options. Choose an approximate target size per file. Your originals are preserved. For unprotected DVDs and Blu-rays, select “Open disc drive” to choose titles. Conversion on the media server requires server support and permission.
+
+![Two MKV copies will use H.265 with a target of 1500 MB per file. The actual size can vary.](bilder/video-konvertieren.png)
+
+#### More sections
 
 DAISY, HörMal and Podcasts in version 2.71.0 with fictional examples
 
