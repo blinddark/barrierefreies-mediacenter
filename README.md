@@ -4,13 +4,31 @@
 
 ## Deutsch
 
-Mit dem Barrierefreien MediaCenter für Windows können Sie per Tastatur und Screenreader fernsehen, Mediatheken durchsuchen und YouTube-Videos abspielen. So finden Sie etwa eine verpasste Sendung in der Mediathek des Senders und starten sie direkt in der App.
+Mit dem Barrierefreien MediaCenter für Windows können Sie mit Maus, Tastatur, Sprache oder Screenreader fernsehen, Mediatheken durchsuchen und YouTube-Videos abspielen. So finden Sie etwa eine verpasste Sendung in der Mediathek des Senders und starten sie direkt in der App.
 
 - **Live-TV und Programmzeitschrift.** Wählen Sie einen Sender Ihrer eingerichteten TV-Quelle oder sehen Sie nach, was als Nächstes läuft.
 - **Mediatheken und YouTube.** Öffnen Sie einzelne Mediatheken oder sortieren Sie neu hinzugefügte Beiträge nach Titel oder Sender. Nach der Anmeldung bei YouTube finden Sie auch Ihre Playlists und neue Videos Ihrer abonnierten Kanäle.
 - **Bedienung.** Mit den Pfeiltasten bewegen Sie sich durch Listen. Die Eingabetaste öffnet den gewählten Eintrag, F1 die Hilfe. Auf Wunsch sagt der Screenreader die Listenposition an, etwa „2 von 5“.
 
-### Erste Schritte mit Version 2.72.0
+### Einrichtungsassistent und Sprachsteuerung ab 2.73.2
+
+**Schritt für Schritt einrichten.** Drücken Sie **F1** und wählen Sie in „Hilfe und Support“ den Einrichtungsassistenten. Entscheiden Sie, welche Quellen Sie nutzen möchten. Der Assistent führt Sie zu den passenden Anmeldungen und Einstellungen. Mit den Pfeiltasten wechseln Sie den Schritt, mit Tab lesen Sie die Erklärung und mit Enter öffnen Sie den Schritt. Jeder Schritt ist freiwillig.
+
+Mit **Esc** können Sie gleich im MediaCenter stöbern. Beim nächsten Aufruf über F1 fragt der Assistent, ob Sie beim zuletzt gewählten Schritt fortsetzen oder von vorn beginnen möchten. Gespeicherte Einstellungen bleiben erhalten. „Beim nächsten Start fortsetzen“ öffnet den Assistenten einmalig beim nächsten Programmstart.
+
+**Per Sprache bedienen.** Drücken Sie **Strg+Umschalt+M** oder wählen Sie „Spracheingabe starten“. Diktieren Sie einen Suchbegriff, prüfen Sie den erkannten Text und bestätigen Sie ihn. Für eine Online-Suche drücken Sie im Suchfeld nochmals Enter. Die Spracherkennung läuft lokal und benötigt ein Mikrofon und das passende Windows-Sprachpaket.
+
+Wenn Sie die Hände frei haben möchten, aktivieren Sie unter „Barrierefreiheit“ das Dauerhören. Sagen Sie zum Beispiel „Media Center leiser“ oder „Media Center Aufnahmekalender“. **Strg+Umschalt+F8** pausiert das Dauerhören oder schaltet es wieder ein. Dauerhören und Wiedergabebefehle im Hintergrund sind getrennt einstellbar und anfangs ausgeschaltet.
+
+### Fernsehprogramm und Aufnahmen
+
+- **Jetzt und danach.** Bei Zattoo und waipu.tv sehen Sie auch die nächste Sendung, sofern der Anbieter sie meldet. Öffnen Sie auf einem Sender mit **Umschalt+F10** die Option „EPG daneben anzeigen“. Bei Joyn können Sie in dieser Ansicht das Programm lesen.
+- **Sendungsinfos lesen oder hören.** Das Informationsfeld zeigt die Dauer und bei laufenden Sendungen die Restzeit. Im Zattoo-Senderprogramm können Sie je nach Angebot auch Genre, Jahr und Inhaltsangabe lesen. Aktivieren Sie unter „Barrierefreiheit“ die Option „Sendungsinfos beim Navigieren im EPG vorlesen“, wenn Sie nach einer kurzen Pause Details hören möchten.
+- **Mehrere Sendungen planen.** Bei Zattoo und waipu.tv markieren Sie Sendungen mit der Leertaste. Mit Umschalt+Tab wechseln Sie den Sender, mit Tab kehren Sie ins Programm zurück. Enter zeigt die Auswahl zur Bestätigung. Sie benötigen ein Konto, einen passenden Tarif und die Aufnahmefreigabe für die jeweilige Sendung.
+- **Sendungen finden.** Unter „EPG und Aufnahmen“ können Sie nach gekennzeichneter Audiodeskription filtern, den Aufnahmekalender prüfen und Erinnerungen einrichten. Für Erinnerungen muss das MediaCenter geöffnet bleiben.
+- **Eigener Receiver.** Verbinden Sie einen Enigma2-Receiver wie die Vu+ über OpenWebif. Greifen Sie auf TV- und Radiosender aus Ihren Bouquets zu, lesen Sie Programmdaten und nehmen Sie lokal auf. Die Timer des Receivers bleiben unverändert.
+
+### Musik, Streaming und Discs
 
 - **Audio-CDs und BIN/CUE-Abbilder** öffnen Sie unter „Downloads → Audio-CD abspielen oder speichern“. Wählen Sie ein Laufwerk oder die CUE-Datei neben den BIN-Dateien. Enter spielt den Titel ab oder pausiert ihn. Mit der Leertaste markieren Sie Titel. Umschalt+F10 öffnet das Kontextmenü.
 - **Titel speichern** können Sie über „Markierte Titel speichern …“ oder „Nur diesen Titel speichern …“ im Kontextmenü. Prüfen Sie im selben Fenster Format und Qualität. Wählen Sie „Zielordner wählen und speichern …“. Esc führt von der Formatprüfung mit unveränderter Auswahl zurück zu den Titeln und von dort ins MediaCenter.
@@ -131,13 +149,31 @@ Für jede veröffentlichte Version finden Sie die Änderungen auf der Release-Se
 
 ## English
 
-Barrierefreies MediaCenter is a Windows app for watching live TV, browsing broadcasters’ on-demand libraries and playing YouTube videos with a keyboard and screen reader. If you miss a programme, you can find it in the broadcaster’s library and play it directly in the app.
+Barrierefreies MediaCenter is a Windows app for watching live TV, browsing broadcasters’ on-demand libraries and playing YouTube videos with a mouse, keyboard, voice commands or screen reader. If you miss a programme, you can find it in the broadcaster’s library and play it directly in the app.
 
 - **Live TV and programme guide.** Choose a channel from your configured TV provider or check what’s on next.
 - **On-demand libraries and YouTube.** Browse individual broadcasters’ libraries or sort recent additions by title or broadcaster. Sign in to YouTube to find your playlists and new videos from channels you subscribe to.
 - **Keyboard and screen reader controls.** Use the arrow keys to move through lists, Enter to open the selected item and F1 for help. You can turn on list position announcements to hear, for example, “2 of 5”.
 
-### Getting started with version 2.72.0
+### Setup wizard and voice control in 2.73.2 and later
+
+**Set up at your own pace.** Press **F1** and choose Setup wizard under Help and Support. Select the sources you want to use. The wizard takes you to the relevant sign-in screens and settings. Use the arrow keys to select a step, Tab to read its explanation and Enter to open it. Every step is optional.
+
+Press **Esc** to explore MediaCenter. When you reopen the wizard with F1, you can resume at the last selected step or start again. Your saved settings are kept either way. You can also ask the wizard to open once at the next startup.
+
+**Use your voice.** Press **Ctrl+Shift+M** or select “Start voice input”. Dictate a search term, review the recognised text and confirm it. To search online, press Enter again in the search field. Local speech recognition requires a microphone and a matching Windows speech pack.
+
+For hands-free control, enable continuous listening under Accessibility. Try “Media Center quieter” or “Media Center recording calendar”. **Ctrl+Shift+F8** pauses or resumes listening. Continuous listening and background playback commands are separate options. Both are off by default.
+
+### TV guide and recordings
+
+- **Now and next.** Zattoo and waipu.tv show the next programme when available. Press **Shift+F10** on a channel and choose “Show guide alongside channels”. Joyn offers a read-only guide.
+- **Read or hear programme details.** The information panel shows the duration and time remaining. Zattoo’s channel guide adds the genre, year and synopsis when available. Under Accessibility, select “Read programme details while browsing the guide” to hear extra information after a short pause.
+- **Schedule several programmes.** On Zattoo and waipu.tv, press Space to select programmes. Press Shift+Tab to change channels, then Tab to return to the guide. Press Enter to review and confirm your selection. You need a signed-in account, a suitable plan and a programme eligible for recording.
+- **Find a programme.** Use the guide and recordings menu to filter for programmes marked with audio description, check your recording calendar and set reminders. Keep MediaCenter open to receive reminders.
+- **Connect your receiver.** Use OpenWebif with an Enigma2 receiver such as a Vu+ to browse TV and radio bouquets, check the guide and record locally. Your receiver’s timers stay unchanged.
+
+### Music, streaming and discs
 
 - **Audio CDs and BIN/CUE images** are under Downloads → Play or save audio CD. Choose a drive or the CUE file next to the BIN files. Enter plays or pauses a track, Space checks or unchecks it and Shift+F10 opens the context menu.
 - **Save tracks** by selecting “Save checked tracks …” or “Save only this track …” in the context menu. Review the format and quality in the same window and select “Choose folder and save …”. Esc returns to the track list with your check marks intact. Press Esc in the list to return to MediaCenter.
